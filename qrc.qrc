@@ -1,0 +1,38 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/images/background-day.png</file>
+        <file>assets/images/bluebird-downflap.png</file>
+        <file>assets/images/bluebird-midflap.png</file>
+        <file>assets/images/bluebird-upflap.png</file>
+        <file>assets/images/gameover.png</file>
+        <file>assets/images/pipe-green.png</file>
+        <file>assets/images/skins/cyan-bird.png</file>
+        <file>assets/images/skins/cyan-pipe.png</file>
+        <file>assets/images/skins/cyan-sky.png</file>
+        <file>assets/images/skins/green-bird.png</file>
+        <file>assets/images/skins/green-pipe.png</file>
+        <file>assets/images/skins/green-sky.png</file>
+        <file>assets/images/skins/orange-bird.png</file>
+        <file>assets/images/skins/orange-pipe.png</file>
+        <file>assets/images/skins/orange-sky.png</file>
+        <file>assets/images/skins/pink-pipe.png</file>
+        <file>assets/images/skins/pink-sky.png</file>
+        <file>assets/images/skins/purple-bird.png</file>
+        <file>assets/images/skins/purple-pipe.png</file>
+        <file>assets/images/skins/purple-sky.png</file>
+        <file>assets/images/skins/red-bird.png</file>
+        <file>assets/images/skins/red-pipe.png</file>
+        <file>assets/images/skins/red-sky.png</file>
+        <file>assets/images/skins/yellow-bird.png</file>
+        <file>assets/images/skins/yellow-pipe.png</file>
+        <file>assets/images/skins/yellow-sky.png</file>
+        <file>assets/sound/bgm.wav</file>
+        <file>assets/sound/hit.wav</file>
+        <file>assets/sound/point.wav</file>
+        <file>assets/sound/wing.wav</file>
+        <file>assets/sound/coin.wav</file>
+        <file>assets/sound/power.wav</file>
+        <file>assets/sound/shield.wav</file>
+        <file>assets/sound/record.wav</file>
+    </qresource>
+</RCC>
