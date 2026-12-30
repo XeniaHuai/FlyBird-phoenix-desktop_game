@@ -1,0 +1,9 @@
+﻿# Qt 工程构建产物
+build/
+*.o
+*.obj
+*.exe
+*.dll
+.qmake.stash
+moc_*.cpp
+
