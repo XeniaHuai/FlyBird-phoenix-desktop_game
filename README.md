@@ -17,8 +17,15 @@ FlyBird-phoenix-desktop_game/
 │   ├── 测试工作总结报告、测试用例、项目工作总结报告、软件使用说明书
 │   └── 历史版本/      各文档的早期版本（V0.1、V0.2）
 ├── 安装程序/          FlyBird-phoenix 安装包
+├── 测试/              测试用例清单与自动化测试脚本
+│   ├── FlyBird_测试用例清单.md   黑盒、边界、兼容性、性能、响应、稳定性用例
+│   ├── test_blackbox.py / test_boundary.py / test_compatibility.py
+│   ├── test_performance.py / test_response.py
+│   └── stability_monitor.py      长时间运行稳定性监测脚本
 └── .gitignore        构建产物忽略规则
 ```
+
+测试脚本依赖 Python 3 与标准库，运行方式见 `测试/FlyBird_测试用例清单.md` 中每条用例的执行说明。
 
 ## 构建方法
 
